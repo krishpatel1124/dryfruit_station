@@ -1,38 +1,97 @@
-.App {
-  text-align: center;
+body {
+  background-color: #f8f9fa;
+  font-family: 'Arial', sans-serif;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.container {
+  margin-top: 20px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.table {
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.btn-primary {
+  background-color: #28a745;
+  border-color: #28a745;
 }
 
-.App-link {
-  color: #61dafb;
+.btn-primary:hover {
+  background-color: #218838;
+  border-color: #1e7e34;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.modal-content {
+  border-radius: 10px;
+}
+
+.footer {
+  margin-top: 50px;
+}
+
+/* Supplier Panel Styles */
+.supplier-panel .card {
+  border: 1px solid #007bff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,123,255,0.2);
+  transition: transform 0.2s;
+}
+
+.supplier-panel .card:hover {
+  transform: translateY(-5px);
+}
+
+.supplier-panel .btn-primary {
+  background-color: #007bff;
+  border-color: #007bff;
+}
+
+.supplier-panel .btn-primary:hover {
+  background-color: #0056b3;
+  border-color: #004085;
+}
+
+.supplier-panel .btn-danger {
+  background-color: #dc3545;
+  border-color: #dc3545;
+}
+
+.supplier-panel .btn-danger:hover {
+  background-color: #c82333;
+  border-color: #bd2130;
+}
+
+/* Customer Panel Styles */
+.customer-panel .card {
+  border: 1px solid #28a745;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(40,167,69,0.2);
+  transition: transform 0.2s;
+}
+
+.customer-panel .card:hover {
+  transform: translateY(-5px);
+}
+
+.customer-panel .btn-primary {
+  background-color: #28a745;
+  border-color: #28a745;
+}
+
+.customer-panel .btn-primary:hover {
+  background-color: #218838;
+  border-color: #1e7e34;
+}
+
+.customer-panel .btn-danger {
+  background-color: #dc3545;
+  border-color: #dc3545;
+}
+
+.customer-panel .btn-danger:hover {
+  background-color: #c82333;
+  border-color: #bd2130;
 }
